@@ -1,0 +1,61 @@
+site_name: OPSHUBAMA
+site_description: Operations, systems, and practical guidance for reliable work.
+site_url: https://opshubama.com/
+copyright: "&copy; 2026 OPSHUBAMA. All rights reserved."
+docs_dir: docs
+site_dir: site
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - content.code.copy
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: purple
+      accent: pink
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: purple
+      accent: pink
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - toc:
+      title: On this page
+      permalink: true
+
+extra_css:
+  - stylesheets/opshubama.css
+  - stylesheets/opshubama-dark.css
+
+nav:
+  - Home: index.md
+  - OPSHUBAMA:
+      - Overview: content/index.md
+
