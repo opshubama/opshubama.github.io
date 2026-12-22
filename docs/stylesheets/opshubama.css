@@ -44,7 +44,7 @@ html { scrollbar-gutter: stable; }
 .oh-card > span:nth-of-type(2) { color:var(--oh-muted); font-size:.76rem; line-height:1.65; }
 @media(max-width:760px) { .md-grid{max-width:100%;} .md-content__inner{padding:0 .2rem 2rem;} .oh-hero{margin-top:0;padding:2rem 1.4rem;} .oh-card-grid{grid-template-columns:1fr;} .oh-card{min-height:160px;} }
 
-/* Match the Eng4Kor single-line test treatment for the temporary menu item. */
+/* Keep the single-line treatment available for the Speaking & Conversation menu item. */
 .md-nav--primary .md-nav__link[href*="skills/speaking"] {
   font-size: .66rem;
   white-space: nowrap;
