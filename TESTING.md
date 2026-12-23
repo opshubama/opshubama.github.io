@@ -38,3 +38,15 @@ npm run test:e2e
 Do not weaken an assertion simply to make a test pass. Inspect the Playwright trace, screenshot, video, and workflow log. Determine whether a failure comes from a real site regression, deployment timing, or an incorrect test locator. Correct the root cause and rerun the browser tests.
 
 GitHub Actions retains the Playwright report and diagnostics for 14 days.
+
+## Validated Baseline
+
+- Validation date: 2026-12-24 (Korea Standard Time)
+- Tested source revision: `5c051d5ce20a54ad1b1c1596dc7e89f994aee9ea`
+- Deployment workflow run: [51398485430](https://github.com/opshubama/opshubama.github.io/actions/runs/51398485430) — successful.
+- Browser regression workflow run: [51398682987](https://github.com/opshubama/opshubama.github.io/actions/runs/51398682987) — successful.
+- Browser: Chromium
+- Deployed revision checkout, Node.js setup, Playwright installation, Chromium installation, deployed-site availability check, browser regression tests, and report upload all succeeded.
+- Report artifact: `opshubama-playwright-results` — uploaded successfully; retained for 14 days.
+
+The validated scope is limited to the landing page, Overview page content, and navigation between them. It does not represent complete coverage of OPSHUBAMA.
