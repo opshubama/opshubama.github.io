@@ -1,0 +1,8 @@
+{
+  "name": "opshubama-browser-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser regression tests for the deployed OPSHUBAMA documentation website.",
+  "scripts": {"test:e2e":"playwright test","test:e2e:headed":"playwright test --headed","test:e2e:report":"playwright show-report"},
+  "devDependencies": {"@playwright/test":"^1.57.0"}
+}
