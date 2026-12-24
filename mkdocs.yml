@@ -48,8 +48,11 @@ markdown_extensions:
       permalink: true
 
 extra_css:
-  - stylesheets/opshubama.css
+  - stylesheets/opshubama.css?v=20261225-01
   - stylesheets/opshubama-dark.css
+
+extra_javascript:
+  - javascripts/mobile-navigation.js?v=20261225-01
 
 nav:
   - Home: index.md
