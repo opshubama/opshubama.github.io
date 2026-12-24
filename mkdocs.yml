@@ -52,7 +52,7 @@ extra_css:
   - stylesheets/opshubama-dark.css
 
 extra_javascript:
-  - javascripts/mobile-navigation.js?v=20261225-03
+  - javascripts/mobile-navigation.js?v=20261225-04
 
 nav:
   - Home: index.md
