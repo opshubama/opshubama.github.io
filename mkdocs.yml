@@ -52,10 +52,11 @@ extra_css:
   - stylesheets/opshubama-dark.css
 
 extra_javascript:
-  - javascripts/shared-theme.js?v=20270101-05
-  - javascripts/mobile-navigation.js?v=20270101-01
+  - javascripts/shared-theme.js?v=20261225-03
+  - javascripts/mobile-navigation.js?v=20261225-01
 
 nav:
   - Home: index.md
   - OPSHUBAMA:
       - Overview: content/index.md
+      - Operating Principles: content/operating-principles.md
