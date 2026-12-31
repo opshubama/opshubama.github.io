@@ -41,7 +41,7 @@ jobs:
       - name: Preserve root assets
         run: |
           cp CNAME site/CNAME
-          cp docs/CNAME site/CNAME
+          cp docs/en/CNAME site/CNAME
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
