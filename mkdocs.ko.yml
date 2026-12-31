@@ -59,3 +59,4 @@ nav:
   - 홈: index.md
   - OPSHUBAMA:
       - 개요: content/index.md
+      - 운영 원칙: content/operating-principles.md
