@@ -52,7 +52,7 @@ extra_css:
   - stylesheets/opshubama-dark.css
 
 extra_javascript:
-  - javascripts/shared-theme.js?v=20261231-01
+  - javascripts/shared-theme.js?v=20270101-02
   - javascripts/mobile-navigation.js?v=20261225-04
 
 nav:
