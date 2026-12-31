@@ -1,0 +1,33 @@
+name: Validate bilingual OPSHUBAMA build
+
+on:
+  push:
+    branches: [bilingual-rollout-20261231]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Build English edition
+        run: python -m mkdocs build --clean --strict --config-file mkdocs.yml
+      - name: Build Korean edition
+        run: python -m mkdocs build --clean --strict --config-file mkdocs.ko.yml
+      - name: Check generated language roots
+        run: |
+          test -f site/en/index.html
+          test -f site/ko/index.html
+          test -f site/en/content/index.html
+          test -f site/ko/content/index.html
