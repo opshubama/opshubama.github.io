@@ -15,7 +15,7 @@ test.describe("OPSHUBAMA bilingual public documentation", () => {
     await expect(page.getByRole("heading", { name: /Make operations clear\.? Make systems dependable\.?/ })).toBeVisible();
     const link = page.getByRole("link", { name: /Explore the documentation/i });
     await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute("href", "content/");
+    await expect(link).toHaveAttribute("href", "https://opshubama.com/en/content/");
 
     await link.click();
     await expect(page).toHaveURL(/\/en\/content\/$/);
