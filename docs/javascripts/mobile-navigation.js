@@ -4,14 +4,17 @@
 
   function addLanguageSwitch() {
     const header = document.querySelector(".md-header__inner");
-    if (!header || header.querySelector(".site-language-switch")) return;
+    if (!header) return;
     const current = window.location.pathname;
     const language = current.startsWith("/ko/") ? "ko" : "en";
     const path = current.replace(/^\/(en|ko)(?=\/)/, "") || "/";
-    const nav = document.createElement("nav");
-    nav.className = "site-language-switch";
-    nav.setAttribute("aria-label", "Language");
-    nav.style.cssText = "display:flex;align-items:center;gap:.55rem;margin-left:auto;padding:0 .75rem;font-size:.78rem;white-space:nowrap";
+    let nav = header.querySelector(".site-language-switch");
+    if (!nav) {
+      nav = document.createElement("nav");
+      nav.className = "site-language-switch";
+      nav.setAttribute("aria-label", "Language");
+      nav.style.cssText = "display:flex;align-items:center;gap:.55rem;margin-left:auto;padding:0 .75rem;font-size:.78rem;white-space:nowrap";
+    }
     const en = document.createElement("a");
     en.href = "/en" + path;
     en.lang = "en";
@@ -25,8 +28,8 @@
     ko.textContent = "Korean";
     if (language === "en") en.setAttribute("aria-current", "page");
     else ko.setAttribute("aria-current", "page");
-    nav.append(en, separator, ko);
-    header.append(nav);
+    nav.replaceChildren(en, separator, ko);
+    if (!nav.isConnected) header.append(nav);
   }
 
   function addMobileNavigation() {
