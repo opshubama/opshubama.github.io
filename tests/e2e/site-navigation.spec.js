@@ -18,10 +18,10 @@ test.describe("OPSHUBAMA bilingual public documentation", () => {
     await expect(link).toHaveAttribute("href", "https://opshubama.com/en/content/");
 
     await link.click();
-    await expect(page).toHaveURL(/\\/en\\/content\\/$/);
+    await expect(page).toHaveURL(/\/en\/content\/$/);
     await expect(page.getByRole("heading", { name: "OPSHUBAMA Overview", level: 1 })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Main themes", level: 2 })).toBeVisible();
-    await expect(page.getByText(/Systems: components, architecture, dependencies, and boundaries\\./)).toBeVisible();
+    await expect(page.getByText(/Systems: components, architecture, dependencies, and boundaries\./)).toBeVisible();
     await expect(page.getByRole("heading", { name: "How this documentation grows", level: 2 })).toBeVisible();
   });
 
@@ -32,7 +32,7 @@ test.describe("OPSHUBAMA bilingual public documentation", () => {
     const link = page.getByRole("link", { name: /문서 살펴보기/i });
     await expect(link).toBeVisible();
     await link.click();
-    await expect(page).toHaveURL(/\\/ko\\/content\\/$/);
+    await expect(page).toHaveURL(/\/ko\/content\/$/);
     await expect(page.getByRole("heading", { name: "OPSHUBAMA 개요", level: 1 })).toBeVisible();
   });
 });
