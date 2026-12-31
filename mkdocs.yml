@@ -1,9 +1,9 @@
 site_name: OPSHUBAMA
 site_description: Operations, systems, and practical guidance for reliable work.
-site_url: https://opshubama.com/
+site_url: https://opshubama.com/en/
 copyright: "&copy; 2026 OPSHUBAMA. All rights reserved."
 docs_dir: docs
-site_dir: site
+site_dir: site/en
 strict: true
 
 theme:
