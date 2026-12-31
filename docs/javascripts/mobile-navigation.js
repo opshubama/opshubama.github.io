@@ -28,12 +28,14 @@
     }
 
     function goHome() {
-      const homeLink = document.querySelector('.md-nav--primary a.md-nav__link[href="/"], .md-nav--primary a.md-nav__link[href$="/index.html"]');
+      const homeLink = document.querySelector(".md-nav--primary .md-nav__item:first-child > a.md-nav__link[href]");
       if (homeLink) {
         homeLink.click();
-      } else {
-        window.location.assign("/");
+        return;
       }
+
+      const language = window.location.pathname.startsWith("/ko/") ? "ko" : "en";
+      window.location.assign("/" + language + "/");
     }
 
     const controls = [
