@@ -17,10 +17,11 @@ flowchart TD
     A --> E["WORKHUBAMA<br/>Work & Project Management"]
     A --> F["ENG4KOR<br/>English & Korean"]
 
-    classDef central fill:#263B59,color:#fff,stroke:#263B59,stroke-width:2px
+    classDef central fill:#263B59,stroke:#263B59,color:#FFFFFF,font-weight:bold,stroke-width:2px
     classDef site fill:#f3f5f8,color:#182230,stroke:#8996a8,stroke-width:1px
     class A central
     class B,C,D,E,F site
+    style A color:#FFFFFF,font-weight:bold
 ```
 
 The diagram shows the relationship between the central organization and its five documentation sites. It is a conceptual overview of their roles, not a legal or formal corporate organization chart.
