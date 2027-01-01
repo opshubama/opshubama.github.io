@@ -17,10 +17,11 @@ flowchart TD
     A --> E["WORKHUBAMA<br/>업무 및 프로젝트 관리"]
     A --> F["ENG4KOR<br/>영어 및 한국어"]
 
-    classDef central fill:#263B59,color:#fff,stroke:#263B59,stroke-width:2px
+    classDef central fill:#263B59,stroke:#263B59,color:#FFFFFF,font-weight:bold,stroke-width:2px
     classDef site fill:#f3f5f8,color:#182230,stroke:#8996a8,stroke-width:1px
     class A central
     class B,C,D,E,F site
+    style A color:#FFFFFF,font-weight:bold
 ```
 
 이 다이어그램은 중심 조직과 5개 문서화 사이트의 관계를 개념적으로 보여줍니다. 법적 또는 공식적인 기업 조직도를 의미하지는 않습니다.
