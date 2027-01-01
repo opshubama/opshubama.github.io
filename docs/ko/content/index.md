@@ -8,7 +8,7 @@ OPSHUBAMA는 안정적인 운영과 시스템을 위한 실무적 기반을 살�
 
 SolutionAMA는 프로젝트 전반의 방향을 제시하고 각 프로젝트의 업무를 조율하는 중심 조직입니다. 관련 활동과 지식은 각기 다른 목적을 가진 5개의 전용 문서화 사이트를 통해 기록하고 공유합니다. 각 사이트는 고유한 영역을 담당하면서 SolutionAMA라는 더 큰 환경 안에서 서로 연결됩니다.
 
-![SolutionAMA와 다섯 문서화 사이트](../assets/solutionama-organization.svg){ .oh-org-chart }
+![SolutionAMA와 다섯 문서화 사이트](../assets/solutionama-organization.svg)
 
 이 다이어그램은 중심 조직과 5개 문서화 사이트의 관계를 개념적으로 보여줍니다. 법적 또는 공식적인 기업 조직도를 의미하지는 않습니다.
 
