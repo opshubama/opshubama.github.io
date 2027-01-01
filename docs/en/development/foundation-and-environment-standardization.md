@@ -4,7 +4,23 @@
 > **Last updated:** 2027-01-02  
 > **Purpose:** Record the current direction, decisions, and planned work while the foundation is being designed and built. This document is not a declaration that the architecture or implementation is complete.
 
-## 1. Why This Work Is Needed
+## 1. Problem Intake and Prioritization
+
+We begin by examining a problem through questions and answers. This initial dialogue helps clarify what the problem actually is, who or what it affects, what has already been tried, and what kind of outcome would be useful. We do not assume in advance that the answer must be software or that every discussion must lead to a development project.
+
+The appropriate form of a solution depends on the nature of the problem. In some cases, a direct answer or a written document is enough. In others, the problem may call for a software-based solution, such as developing or improving a website. It may also be better addressed by sharing knowledge and experience through a live stream or YouTube content. These are different ways to deliver a solution, not goals that every problem must be made to fit.
+
+We also have to decide which problems deserve attention first. Rather than concentrating on one type of activity or trying to pursue every possible idea, we compare needs and priorities, then allocate our limited time and resources accordingly. Work with relatively low importance or urgency may be deferred, reduced in scope, or deliberately set aside. Choosing what not to do is part of responsible problem-solving.
+
+The process can therefore be summarized as:
+
+1. Start with questions and answers to understand and examine the problem.
+2. Identify an appropriate form of solution: an answer, a document, a software system, shared content, or a combination.
+3. Evaluate the problem against other needs and establish its priority.
+4. Define a practical scope and decide whether to proceed, defer, reduce, or set it aside.
+5. Deliver the chosen solution and review whether it addressed the original need.
+
+## 2. Why This Work Is Needed
 
 SolutionAMA works on problems across different areas. Software development is an important means of solving problems, but it is not the only activity and should not consume all available time and resources.
 
@@ -16,7 +32,7 @@ Our guiding principle is:
 
 We will develop and maintain practical systems for our own projects, improve them through real use, and share useful results and experience with other developers and creators.
 
-## 2. Problem-Solving and Delivery Principles
+## 3. Problem-Solving and Delivery Principles
 
 ### 2.1 Define the problem before choosing the technology
 
@@ -43,7 +59,7 @@ A first implementation does not need to match the completeness of a mature frame
 
 Evaluate available libraries, frameworks, and services before building replacements. The decision to build should be based on project needs, integration, maintainability, control, and practical value—not on a goal of competing with established products.
 
-## 3. Development and Broadcasting
+## 4. Development and Broadcasting
 
 Development is the primary activity; broadcasting is a way to share selected work and learning.
 
@@ -56,7 +72,7 @@ This means:
 - Work that is not shown on air should still be documented where it matters for maintenance and continuity.
 - Public content must distinguish implemented and verified capabilities from proposals and work in progress.
 
-## 4. Target Architecture
+## 5. Target Architecture
 
 The current direction separates the shared foundation, developer productivity tools, and individual applications.
 
@@ -94,7 +110,7 @@ A possible future design is to use a database-independent schema metadata model 
 
 Applications such as ContentStudio and CodeUtilWorks should consume only the shared packages and tools they need. Application-specific business rules, entities, configuration, and UI should remain in their own projects unless a capability is genuinely reusable.
 
-## 5. Planned Work Sequence
+## 6. Planned Work Sequence
 
 The current preparation sequence is:
 
@@ -108,7 +124,7 @@ The current preparation sequence is:
 
 This sequence is provisional and may be adjusted as dependencies and findings become clear. In particular, CodeUtilWorks work that depends on shared modules should not be implemented prematurely with temporary duplicate foundations.
 
-## 6. Completion Criteria for Each Phase
+## 7. Completion Criteria for Each Phase
 
 A phase should be considered complete when its agreed scope has a usable result and its completion criteria have been checked. Depending on the phase, this may include:
 
@@ -120,7 +136,7 @@ A phase should be considered complete when its agreed scope has a usable result 
 
 Completion of one phase does not mean the entire system is finished. It means the agreed result is available and the next phase can be planned deliberately.
 
-## 7. Current Status and Open Design Work
+## 8. Current Status and Open Design Work
 
 The following items remain under design or verification:
 
