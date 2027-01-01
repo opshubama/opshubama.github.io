@@ -60,3 +60,5 @@ nav:
   - OPSHUBAMA:
       - Overview: content/index.md
       - Operating Principles: content/operating-principles.md
+  - Development:
+      - Foundation & Environment Standardization: development/foundation-and-environment-standardization.md
