@@ -34,11 +34,11 @@ We will develop and maintain practical systems for our own projects, improve the
 
 ## 3. Problem-Solving and Delivery Principles
 
-### 2.1 Define the problem before choosing the technology
+### 3.1 Define the problem before choosing the technology
 
 Understand the actual problem, the people and work involved, and the outcome that would make the effort worthwhile. A software solution should not be assumed to be necessary for every problem.
 
-### 2.2 Set a clear scope for each phase
+### 3.2 Set a clear scope for each phase
 
 Some problems take substantial research and time before a complete solution can be proposed. In those cases, define the overall direction but divide the work into manageable phases.
 
@@ -51,11 +51,11 @@ For each phase, record:
 
 Complete and evaluate a useful phase before expanding its scope. This prevents an open-ended effort from delaying all practical outcomes.
 
-### 2.3 Prefer practical progress over premature perfection
+### 3.3 Prefer practical progress over premature perfection
 
 A first implementation does not need to match the completeness of a mature framework. It must, however, have an honest statement of its current capabilities, limitations, and intended use. Improve it through testing and real-world use rather than claiming completeness prematurely.
 
-### 2.4 Use existing solutions where appropriate
+### 3.4 Use existing solutions where appropriate
 
 Evaluate available libraries, frameworks, and services before building replacements. The decision to build should be based on project needs, integration, maintainability, control, and practical value—not on a goal of competing with established products.
 
