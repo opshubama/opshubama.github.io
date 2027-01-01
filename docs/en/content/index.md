@@ -8,7 +8,7 @@ The documentation focuses on making work understandable and repeatable through c
 
 SolutionAMA is the central organization that provides direction and coordinates work across its projects. Its activities and knowledge are documented through five dedicated sites. Each site has its own focus, while the sites work together as parts of the wider SolutionAMA environment.
 
-![SolutionAMA and its five documentation sites](../assets/solutionama-organization.svg){ .oh-org-chart }
+![SolutionAMA and its five documentation sites](../assets/solutionama-organization.svg)
 
 The diagram shows the relationship between the central organization and its five documentation sites. It is a conceptual overview of their roles, not a legal or formal corporate organization chart.
 
