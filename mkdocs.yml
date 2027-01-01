@@ -48,7 +48,7 @@ markdown_extensions:
       permalink: true
 
 extra_css:
-  - stylesheets/opshubama.css?v=20270102-03
+  - stylesheets/opshubama.css?v=20270102-04
   - stylesheets/opshubama-dark.css
 
 extra_javascript:
