@@ -44,19 +44,20 @@ html { scrollbar-gutter: stable; }
 .oh-card > span:nth-of-type(2) { color:var(--oh-muted); font-size:.76rem; line-height:1.65; }
 @media(max-width:760px) { .md-grid{max-width:100%;} .md-content__inner{padding:0 .2rem 2rem;} .oh-hero{margin-top:0;padding:2rem 1.4rem;} .oh-card-grid{grid-template-columns:1fr;} .oh-card{min-height:160px;} }
 
-/* Force readable white text in Mermaid's HTML and SVG label renderers. */
-.md-typeset .mermaid .node.central .label,
-.md-typeset .mermaid .node.central .label *,
-.md-typeset .mermaid .node.central foreignObject,
-.md-typeset .mermaid .node.central foreignObject div,
-.md-typeset .mermaid .node.central foreignObject span,
-.md-typeset .mermaid .node.central .nodeLabel,
-.md-typeset .mermaid .node.central text,
-.md-typeset .mermaid .node.central tspan {
-  color: #fff !important;
-  fill: #fff !important;
-  font-weight: 700 !important;
-  opacity: 1 !important;
+/* Responsive organization diagram with explicit SVG text colors. */
+.oh-org-chart { width:100%; max-width:940px; margin:1rem auto 1.2rem; }
+.oh-org-chart svg { display:block; width:100%; height:auto; overflow:visible; }
+.oh-org-chart .central-title,
+.oh-org-chart .central-sub { fill:#fff !important; font-family:Arial,sans-serif; font-weight:700; }
+.oh-org-chart .central-title { font-size:15px; }
+.oh-org-chart .central-sub { font-size:13px; }
+.oh-org-chart .site-title,
+.oh-org-chart .site-sub { fill:#182230; font-family:Arial,sans-serif; }
+.oh-org-chart .site-title { font-size:12px; font-weight:700; }
+.oh-org-chart .site-sub { font-size:11px; font-weight:400; }
+@media(max-width:600px) {
+  .oh-org-chart { width:100%; overflow-x:auto; }
+  .oh-org-chart svg { min-width:700px; }
 }
 
 /* Keep the single-line treatment available for the Speaking & Conversation menu item. */
