@@ -44,14 +44,19 @@ html { scrollbar-gutter: stable; }
 .oh-card > span:nth-of-type(2) { color:var(--oh-muted); font-size:.76rem; line-height:1.65; }
 @media(max-width:760px) { .md-grid{max-width:100%;} .md-content__inner{padding:0 .2rem 2rem;} .oh-hero{margin-top:0;padding:2rem 1.4rem;} .oh-card-grid{grid-template-columns:1fr;} .oh-card{min-height:160px;} }
 
-/* Ensure the central SolutionAMA node remains readable in Mermaid diagrams. */
+/* Force readable white text in Mermaid's HTML and SVG label renderers. */
 .md-typeset .mermaid .node.central .label,
 .md-typeset .mermaid .node.central .label *,
+.md-typeset .mermaid .node.central foreignObject,
+.md-typeset .mermaid .node.central foreignObject div,
+.md-typeset .mermaid .node.central foreignObject span,
+.md-typeset .mermaid .node.central .nodeLabel,
 .md-typeset .mermaid .node.central text,
 .md-typeset .mermaid .node.central tspan {
   color: #fff !important;
   fill: #fff !important;
   font-weight: 700 !important;
+  opacity: 1 !important;
 }
 
 /* Keep the single-line treatment available for the Speaking & Conversation menu item. */
